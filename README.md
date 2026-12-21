@@ -2,6 +2,8 @@
 
 # 咚咚鸡
 
+<img width="1024" height="1024" alt="logo" src="https://github.com/user-attachments/assets/4731abaa-798e-4299-bc38-5b5a73951db4" />
+
 **DongDongJi · AI 原生 Web 安全工作台**
 
 把 HTTP 流量、自动化验证、AI Agent 与证据管理放进同一套工作台，  
@@ -29,6 +31,8 @@
 - **扩展与内置靶场**：官方扩展、Runtime 组件和 Skill 通过统一契约装配；内置轻量靶场可直接下载、安装，作为本地授权目标交给 Agent。
 - **百智办公本机 MCP 联动**：通过本机 stdio MCP 连接器，在百智办公中提交评估、查询进度、继续原会话并获取报告，无需打开桌面窗口。
 - **本地优先**：项目数据、会话、模型凭据与签名证书保存在本机；桌面端内置 Chrome for Testing、代理接入与 CA 信任管理。
+
+<img width="1399" height="872" alt="image" src="https://github.com/user-attachments/assets/503b2e43-0518-4504-91e1-bcb7c0ea2e46" />
 
 ## 工作方式
 
